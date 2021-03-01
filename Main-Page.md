@@ -4,6 +4,12 @@ Welcome to the SM_Team wiki!
 The site where everyone can access information on every player from a team. The users can create an account and comment on every player. They will also be able to interact with other users like replying to each other's comments . The user will also be able to delete and edit comments. Each player has a 
 **SCORE** so that the league table can be used to see the least to most popular player. The users can also watch video segments of a football game.
 
+ Here's a example of a site:
+https://www.lcfc.com/matches/results
+SCREENSHOT of how the league table:
+
+Annotation 2021-03-01 154124.jpg
+
 # Things to do
 1. choosing team roles
 2. start working on branches and visual studio

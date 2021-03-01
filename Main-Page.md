@@ -6,9 +6,10 @@ The site where everyone can access information on every player from a team. The 
 
  Here's a example of a site:
 https://www.lcfc.com/matches/results
-SCREENSHOT of how the league table:
 
-Annotation 2021-03-01 154124.jpg
+SCREENSHOT of how the league table is going to look like:
+
+![](Annotation 2021-03-01 154124.jpg)
 
 # Things to do
 1. choosing team roles

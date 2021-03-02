@@ -1,0 +1,1 @@
+My role is to follow the designs created by System Analyst as well as following with modifiying the repository and try to solve the errors. 

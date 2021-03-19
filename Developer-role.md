@@ -1,1 +1,1 @@
-Maitri and Shivangi
+Maitri

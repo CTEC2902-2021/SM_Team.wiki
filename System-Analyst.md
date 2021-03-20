@@ -21,3 +21,6 @@ describes the flow of the process that goes on on the website while performing a
 # UI DESIGN
 shows the design of the web page like the style and design of the web page
 ### Home page:
+![homepage](![wbjpg](https://user-images.githubusercontent.com/76129866/111883707-f73caf00-89b4-11eb-9b08-5f940fbdb0e2.jpg))
+### Clubpage
+

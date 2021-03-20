@@ -9,7 +9,8 @@ So here's the documentation for the web page
 # USE CASE DIAGRAM 
 includes 
 ## User
-## Client as they are the main actors who perform the tasks in the web page.
+## Client 
+as they are the main actors who perform the tasks in the web page.
 
 # CLASS DIAGRAM
 # UML DIAGRAM 

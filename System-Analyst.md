@@ -29,6 +29,7 @@ shows the design of the web page like the style and design of the web page
 ### Player page
 ![wb4](https://user-images.githubusercontent.com/76129866/111886266-c1072b80-89c4-11eb-8a0f-b6de5788cf42.jpg)
 ### Premier league table
+![wb5](https://user-images.githubusercontent.com/76129866/111886392-15121000-89c5-11eb-89e3-9a714430cf76.jpg)
 
 
 

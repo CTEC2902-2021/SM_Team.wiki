@@ -1,7 +1,7 @@
 # System Analyst/Project manager
 
 1. This role includes working on the documentation
-The documentation includes use case diagram, class diagram  UML diagrams and UI design.
+The documentation includes use case diagram, class diagram  UML diagrams and UI design and also guiding the developer to work on the coding .
 
 For this project our main aim is to provide the client with the documentation on the football club.
 So here's the documentation for the web page

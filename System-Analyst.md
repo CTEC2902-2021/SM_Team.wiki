@@ -9,6 +9,7 @@ So here's the documentation for the web page
 # USE CASE DIAGRAM 
 includes 
 ## User
+![User](![use case](https://user-images.githubusercontent.com/76129866/111880515-f4858e00-89a3-11eb-8f7a-c5e778cc3ba1.jpg))
 ## Client 
 as they are the main actors who perform the tasks in the web page.
 

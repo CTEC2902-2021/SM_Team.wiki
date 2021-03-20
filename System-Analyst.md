@@ -20,3 +20,4 @@ as they are the main actors who perform the tasks in the web page.
 describes the flow of the process that goes on on the website while performing a task
 # UI DESIGN
 shows the design of the web page like the style and design of the web page
+### Home page:

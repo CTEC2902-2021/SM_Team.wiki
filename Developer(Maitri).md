@@ -1,4 +1,4 @@
-Developer
+Developer(Maitri)
 
 So, as a developer I and Shivangi am going to create a website that will have multiple pages the first page will displays information about the clubs and players, going through the club pages it will have information about the players. The user will be able to select one football club. The website will have the information of the football club and its player then this page will link to player details. The website will allow users to add, edit and delete the comment also as a developer I will be having a special permission to delete user comments and block the other users who post offensive comments. My aim is to write the coding, design my website so that it is user friendly and solve all errors. My objective will be to use visual studio, follow his lab and solve any errors.
  

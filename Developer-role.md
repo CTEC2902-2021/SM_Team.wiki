@@ -1,1 +1,1 @@
-Maitri, Michalis and I.
+Maitri and I.

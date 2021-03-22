@@ -15,6 +15,7 @@ includes
 as they are the main actors who perform the tasks in the web page.
 
 # CLASS DIAGRAM
+![class](https://user-images.githubusercontent.com/76129866/111981799-1005ab80-8b00-11eb-8462-dfb37961fe6f.jpg)
 
 # UML DIAGRAM 
 describes the flow of the process that goes on on the website while performing a task

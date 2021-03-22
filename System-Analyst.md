@@ -14,7 +14,7 @@ includes
 ![Client](![client use case](https://user-images.githubusercontent.com/76129866/111880582-43cbbe80-89a4-11eb-9ebc-da8c93c9f271.jpg))
 as they are the main actors who perform the tasks in the web page.
 
-# UML DIAGRAM
+# CLASS DIAGRAM
 ![class](https://user-images.githubusercontent.com/76129866/111981799-1005ab80-8b00-11eb-8462-dfb37961fe6f.jpg)
 
 

@@ -15,7 +15,6 @@ Has three use cases which include User, Client
 ![User](![use case](https://user-images.githubusercontent.com/76129866/111880515-f4858e00-89a3-11eb-8f7a-c5e778cc3ba1.jpg))
 ## Client 
 ![Client](![client use case](https://user-images.githubusercontent.com/76129866/111880582-43cbbe80-89a4-11eb-9ebc-da8c93c9f271.jpg))
-as they are the main actors who perform the tasks in the web page.
 
 # CLASS DIAGRAM
 ![class](https://user-images.githubusercontent.com/76129866/111981799-1005ab80-8b00-11eb-8462-dfb37961fe6f.jpg)

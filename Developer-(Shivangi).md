@@ -8,4 +8,6 @@ While working on all the web pages and following the OO principles I also need t
 **what have I done so far**
 
 •I have followed the design which was created by system analysis.
-•
+•Created a table containing information about clubs such as players no, won, draw, lost etc.
+•Edited Club, player page
+•Added html page in to club and player page sach as details_html and Index_html those page which eventually display the in clubs names and as you click on any of the clubs it will display that clubs information.

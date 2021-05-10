@@ -2,6 +2,9 @@
 
 1. This role includes working on the documentation
 The documentation includes use case diagram, class diagram  UML diagrams and UI design and also guiding the developer to work on the coding .
+our role in the assessment is project manager. Myself and my colleagues who will work with me as part of the system analyst role will be responsible for analyzing, modelling, designing the system and assign new issues to a developer. We  will be taking on the responsibility of making sure that all the information and code that is use in our project development is kept clean and tidy as well free of errors and bugs. We will also make sure that the project documentation, design, and test plan match the system requirement.
+
+
 
 For this project our main aim is to provide the client with the documentation on the football club.
 So here's the documentation for the web page

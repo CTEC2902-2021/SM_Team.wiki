@@ -4,5 +4,8 @@ As a developer I and my colleague (Maitri) will be creating a website which will
 We will also make sure that the website has pages which contain information about the club and its players and that page will be linking to the displaying the player details. Same page containing features which allow users to add comments about the players, as well as allowing them to replay to each other’s comments too. 
 Ensuring page should also have usability which allow user to moderate and delete any user’s comments and block user if they post too may unusable or violent comments. My project will also have a page where each player can have their score number of fans, which will allow them to see who is the most and least popular player. Web pages will be displaying the adverts on each page and knowing how many times the ads get clicked by the user. On the website users should be also able to watch the video segment of the football game. 
 To make it attractive and reliable will add logo and much more. 
-While working on all the web pages and following the OO principles I also need to ensure that I need to carry out the various test which will help me making sure all the methods and functions I have created all working the way they supposed to be. I will be also following the lab works which is provided on the black board to guide me through the creating my project. 
-ihkjh
+While working on all the web pages and following the OO principles I also need to ensure that I need to carry out the various test which will help me making sure all the methods and functions I have created all working the way they supposed to be. I will be also following the lab works which is provided on the black board to guide me through the creating my project.
+**what have I done so far**
+
+•I have followed the design which was created by system analysis.
+•

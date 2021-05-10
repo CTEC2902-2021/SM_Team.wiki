@@ -8,7 +8,18 @@ According to the System Analyst use case diagram I need to keep in mind there wi
 
 Our website will contain 5 menu which will be home, league table, matches, news and clubs. For the user they need to sign up using their email and password of they have forgotten any of these details they need to re-register themselves to the website. The league table will have teams name, matched played, won, draw, loss and points. This page will also allow the user to select club and what match is taking place. The player page will have the information of player like name, player id, team, and many more. As a developer I will make sure that the coding is error free and the website will display all the information that is needed. I will make sure that I have closely work with what system analyst has provided me as my code should make clear sense and the website should be user friendly. I will also make sure that I add comment to the code to make them clearer. 
 
+Assigned work 
+Collaborating with another developer which is Shivangi and divided the workload as who is working on which of the parts.
+
 What I have done so far 
 1. Created the home folder- About, Contact and home page.
 2. Edited and added more information the Premier League table.
-3. 
+3. Created the links for home, contact and about us.
+4. Added two Controller-Player and Club.
+5. Created Data Initializer classes for players.
+6. Edited view page for correct layout.
+7. Solved few errors while working.
+8. Added club id and club description. 
+9. Created folder for club, player and created 3 page under those folders.
+10. Hyperlink the player to player details. 
+

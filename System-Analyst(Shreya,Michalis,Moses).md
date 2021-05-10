@@ -10,7 +10,7 @@ For this project our main aim is to provide the client with the documentation on
 So here's the documentation for the web page
 
 # USE CASE DIAGRAM 
-includes 
+Has three use cases which include User, Client
 ## User
 ![User](![use case](https://user-images.githubusercontent.com/76129866/111880515-f4858e00-89a3-11eb-8f7a-c5e778cc3ba1.jpg))
 ## Client 

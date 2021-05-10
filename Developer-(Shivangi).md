@@ -1,9 +1,15 @@
 Shivangi Baldev (Developer) 
 First, I need to start with creating an MVC project which will be based on design created by my group members who is working on system analysis. As Developer my main aim will be following the designs which is created by system analyst as this will give me clear idea about what I need to do to full fill the requirements.  As well as keeping in mind the OO principles which includes encapsulation, inheritance and perhaps polymorphism. 
+
+
 As a developer I and my colleague (Maitri) will be creating a website which will be able to display the first ten football clubs in the premier league. The website will also contain information about the Premier League Table allowing user to select one of the football clubs. 
 We will also make sure that the website has pages which contain information about the club and its players and that page will be linking to the displaying the player details. Same page containing features which allow users to add comments about the players, as well as allowing them to replay to each other’s comments too. 
+
+
 Ensuring page should also have usability which allow user to moderate and delete any user’s comments and block user if they post too may unusable or violent comments. My project will also have a page where each player can have their score number of fans, which will allow them to see who is the most and least popular player. Web pages will be displaying the adverts on each page and knowing how many times the ads get clicked by the user. On the website users should be also able to watch the video segment of the football game. 
-To make it attractive and reliable will add logo and much more. 
+To make it attractive and reliable will add logo and much more.
+
+
 While working on all the web pages and following the OO principles I also need to ensure that I need to carry out the various test which will help me making sure all the methods and functions I have created all working the way they supposed to be. I will be also following the lab works which is provided on the black board to guide me through the creating my project.
 
 ** worked with**

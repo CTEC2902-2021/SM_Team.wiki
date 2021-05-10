@@ -1,10 +1,10 @@
 Welcome to the SM_Team 
 
-**System Analyst **
-**Moses**
-**Shreya**
-**Michalis**
+System Analyst 
+Moses
+Shreya
+Michalis
 
-**Developer **
-**Maitri **
+Developer
+**Maitri**
 **Shivangi**

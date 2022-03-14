@@ -1,4 +1,4 @@
-Shivangi Baldev (Developer) 
+Name here (Developer) 
 First, I need to start with creating an MVC project which will be based on design created by my group members who is working on system analysis. As Developer my main aim will be following the designs which is created by system analyst as this will give me clear idea about what I need to do to full fill the requirements.  As well as keeping in mind the OO principles which includes encapsulation, inheritance and perhaps polymorphism. 
 
 
@@ -13,9 +13,9 @@ To make it attractive and reliable will add logo and much more.
 While working on all the web pages and following the OO principles I also need to ensure that I need to carry out the various test which will help me making sure all the methods and functions I have created all working the way they supposed to be. I will be also following the lab works which is provided on the black board to guide me through the creating my project.
 
 ** worked with**
-Maitri and Michalis
+name and name
 
-Me and Maitri did most of the coding as Michalis contribute with system analysis also he decided to push the work in to the GitHub or upload the files on it. We tried to divide the work throughout so it can be easy to develop the project.
+Me and name did most of the coding as name contribute with system analysis also he decided to push the work in to the GitHub or upload the files on it. We tried to divide the work throughout so it can be easy to develop the project.
 
 
 **what have I done so far**
